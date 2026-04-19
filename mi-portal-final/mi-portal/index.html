@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Colombia Mágica — Portal turístico con los mejores destinos, rutas e itinerarios para explorar la diversidad de Colombia." />
+  <meta name="keywords" content="turismo Colombia, destinos Colombia, viajes Colombia, Cartagena, Medellín, Amazon, turismo ecológico" />
+  <meta name="author" content="Colombia Mágica" />
+  <meta property="og:title" content="Colombia Mágica — Portal Turístico" />
+  <meta property="og:description" content="Descubre los destinos más increíbles de Colombia. Playas, selvas, ciudades y cultura en un solo portal." />
+  <title>Colombia Mágica — Portal Turístico</title>
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@400;600;700&display=swap" />
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-principal" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-texto" href="index.html">
+        🌿 Colombia<span>Mágica</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link nav-link-personalizado active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-personalizado" href="informacion.html">Destinos</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-personalizado" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-personalizado" href="tabla.html">Itinerarios</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-personalizado" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-contenido">
+        <span class="hero-etiqueta">✈ Portal Turístico Oficial</span>
+        <h1>Descubre la magia de<br /><em>Colombia</em></h1>
+        <p>Selvas vibrantes, costas paradisíacas, ciudades coloridas y una cultura inigualable te esperan en el corazón de América del Sur.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="informacion.html" class="btn-primario">Explorar destinos</a>
+          <a href="galeria.html" class="btn-secundario">Ver galería</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><strong>32</strong><span>Departamentos</span></div>
+          <div class="stat-item"><strong>1.800+</strong><span>Aves endémicas</span></div>
+          <div class="stat-item"><strong>6</strong><span>Regiones únicas</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== DESTINOS DESTACADOS (CARDS) ===== -->
+  <main>
+    <section class="seccion" aria-labelledby="tituloDestacados">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="seccion-titulo" id="tituloDestacados">Destinos Destacados</h2>
+          <div class="linea-decorativa mx-auto"></div>
+          <p class="seccion-subtitulo mx-auto text-center">Los lugares más increíbles de Colombia, seleccionados por nuestra comunidad de viajeros.</p>
+        </div>
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card-destino">
+              <div class="card-destino-img-wrapper">
+                <img src="https://plus.unsplash.com/premium_photo-1697730195920-86bc1a6eeab0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Vista panorámica de Cartagena de Indias con sus murallas coloniales y el mar Caribe" class="card-destino-img" />
+                <span class="card-badge">🏆 Más popular</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Cartagena de Indias</h3>
+                <p class="card-text">Ciudad amurallada Patrimonio de la Humanidad, con calles de colores, playas cristalinas y una gastronomía que enamora.</p>
+                <div class="card-info">
+                  <span>📍 Bolívar</span>
+                  <span>⏱ 3-5 días</span>
+                  <span>🌡 28°C</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card-destino">
+              <div class="card-destino-img-wrapper">
+                <img src="https://media.istockphoto.com/id/1882644283/photo/cable-car-transport.jpg?s=2048x2048&w=is&k=20&c=dYIEPJK2gq0I9YPxzf8HRUnm9wntYCZkNd-XJxyRuxI=" alt="Skyline de Medellín con el metro cable y lo verde de la ciudad" class="card-destino-img" />
+                <span class="card-badge">🌟 Trending</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Medellín</h3>
+                <p class="card-text">La ciudad de la eterna primavera. Arte callejero, innovación urbana, fiestas de flores y el famoso metro cable.</p>
+                <div class="card-info">
+                  <span>📍 Antioquia</span>
+                  <span>⏱ 3-4 días</span>
+                  <span>🌡 22°C</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card-destino">
+              <div class="card-destino-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1605940169839-aedc047b0b06?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Exuberante selva amazónica colombiana con río y canoas" class="card-destino-img" />
+                <span class="card-badge">🌿 Eco-turismo</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Amazonas</h3>
+                <p class="card-text">El pulmón del planeta. Avistamiento de delfines rosados, expediciones en selva y comunidades indígenas ancestrales.</p>
+                <div class="card-info">
+                  <span>📍 Leticia</span>
+                  <span>⏱ 4-7 días</span>
+                  <span>🌡 32°C</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card-destino">
+              <div class="card-destino-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1571664347345-2ebc72ec4633?q=80&w=2129&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Desierto de La Tatacoa con sus formaciones rocosas rojas bajo el cielo azul" class="card-destino-img" />
+                <span class="card-badge">🌵 Aventura</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Desierto de La Tatacoa</h3>
+                <p class="card-text">Un oasis de maravillas geológicas. Cielos estrellados incomparables y formaciones rojizas de otro mundo.</p>
+                <div class="card-info">
+                  <span>📍 Huila</span>
+                  <span>⏱ 2-3 días</span>
+                  <span>🌡 35°C</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card-destino">
+              <div class="card-destino-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1559556064-4161b6be179b?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Paisaje del Eje Cafetero con montañas verdes y plantaciones de café" class="card-destino-img" />
+                <span class="card-badge">☕ Cultural</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Eje Cafetero</h3>
+                <p class="card-text">Declarado Patrimonio de la Humanidad. Haciendas cafeteras, el Valle del Cocora y el mejor café del mundo.</p>
+                <div class="card-info">
+                  <span>📍 Quindío</span>
+                  <span>⏱ 3-5 días</span>
+                  <span>🌡 19°C</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card-destino">
+              <div class="card-destino-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1663784995938-4e385e61734c?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Parque Tayrona con playa de arena blanca, selva tropical y mar turquesa" class="card-destino-img" />
+                <span class="card-badge">🏖 Playa</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Parque Tayrona</h3>
+                <p class="card-text">Donde la selva se encuentra con el mar. Playas vírgenes, snorkeling y la imponente Sierra Nevada como telón de fondo.</p>
+                <div class="card-info">
+                  <span>📍 Magdalena</span>
+                  <span>⏱ 2-4 días</span>
+                  <span>🌡 27°C</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <a href="informacion.html" class="btn-primario">Ver todos los destinos →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACCESOS RÁPIDOS ===== -->
+    <section class="seccion seccion-oscura" aria-labelledby="tituloPorQue">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <h2 class="seccion-titulo" id="tituloPorQue">¿Por qué explorar Colombia?</h2>
+            <div class="linea-decorativa"></div>
+            <p class="seccion-subtitulo">Colombia es el único país del mundo con costas en el Pacífico y el Caribe, hogar de la mayor biodiversidad del planeta por km².</p>
+            <div class="d-flex flex-column gap-3 mt-4">
+              <a href="informacion.html" class="btn-primario" style="text-align:center">📖 Información de destinos</a>
+              <a href="galeria.html" class="btn-secundario" style="text-align:center">📸 Galería fotográfica</a>
+              <a href="tabla.html" class="btn-secundario" style="text-align:center">🗺 Itinerarios sugeridos</a>
+              <a href="contacto.html" class="btn-secundario" style="text-align:center">✉ Contáctanos</a>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="aside-card">
+                  <span style="font-size:2rem">🦜</span>
+                  <h4>Biodiversidad</h4>
+                  <p style="font-size:0.9rem;color:#aaa">1.900 especies de aves, el 20% del total mundial.</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="aside-card">
+                  <span style="font-size:2rem">🏛</span>
+                  <h4>Patrimonio</h4>
+                  <p style="font-size:0.9rem;color:#aaa">9 sitios declarados Patrimonio de la Humanidad por la UNESCO.</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="aside-card">
+                  <span style="font-size:2rem">🎭</span>
+                  <h4>Cultura viva</h4>
+                  <p style="font-size:0.9rem;color:#aaa">Más de 65 grupos étnicos indígenas con tradiciones únicas.</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="aside-card">
+                  <span style="font-size:2rem">🌊</span>
+                  <h4>Dos océanos</h4>
+                  <p style="font-size:0.9rem;color:#aaa">El único país de Sudamérica con costas en el Pacífico y el Caribe.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-marca">🌿 Colombia<span>Mágica</span></div>
+          <p>El portal turístico más completo para descubrir los tesoros de Colombia. Planes, rutas e información actualizada para tu próxima aventura.</p>
+        </div>
+        <div class="col-6 col-lg-2 footer-links">
+          <h5>Páginas</h5>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="informacion.html">Destinos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="tabla.html">Itinerarios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3 footer-links">
+          <h5>Destinos</h5>
+          <ul>
+            <li><a href="informacion.html">Cartagena</a></li>
+            <li><a href="informacion.html">Medellín</a></li>
+            <li><a href="informacion.html">Amazonas</a></li>
+            <li><a href="informacion.html">Eje Cafetero</a></li>
+            <li><a href="informacion.html">Tayrona</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 footer-links">
+          <h5>Contacto</h5>
+          <ul>
+            <li><a href="contacto.html">✉ info@colombiamagica.co</a></li>
+            <li><a href="contacto.html">📞 +57 300 123 4567</a></li>
+            <li><a href="#">📘 Facebook</a></li>
+            <li><a href="#">📸 Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="footer-bottom text-center">
+        <p>&copy; 2024 Colombia Mágica — Portal Turístico. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

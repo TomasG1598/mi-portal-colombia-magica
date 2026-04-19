@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacta con Colombia Mágica para recibir asesoría personalizada de viaje, consultar itinerarios y resolver todas tus dudas sobre turismo en Colombia." />
+  <meta name="keywords" content="contacto turismo Colombia, asesoría viaje Colombia, consulta destinos Colombia" />
+  <meta name="author" content="Colombia Mágica" />
+  <meta property="og:title" content="Contacto — Colombia Mágica" />
+  <meta property="og:description" content="¿Tienes dudas sobre tu viaje a Colombia? Escríbenos y te ayudaremos a planificar tu aventura perfecta." />
+  <title>Contacto — Colombia Mágica</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-principal" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-texto" href="index.html">🌿 Colombia<span>Mágica</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link nav-link-personalizado" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-personalizado" href="informacion.html">Destinos</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-personalizado" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-personalizado" href="tabla.html">Itinerarios</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-personalizado active" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="container page-header-contenido">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb breadcrumb-personalizado">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contacto</li>
+        </ol>
+      </nav>
+      <h1>¿Hablamos?</h1>
+      <p>Estamos aquí para ayudarte a planificar el viaje de tus sueños</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion" aria-labelledby="tituloContacto">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+
+          <!-- FORMULARIO -->
+          <div class="col-lg-7">
+            <h2 class="seccion-titulo" id="tituloContacto">Envíanos un mensaje</h2>
+            <div class="linea-decorativa"></div>
+            <p class="seccion-subtitulo mb-4">Completa el formulario y un asesor de viajes te responderá en menos de 24 horas.</p>
+
+            <div class="form-card">
+              <div id="formularioContacto" novalidate>
+
+                <!-- Campo Nombre -->
+                <div class="mb-4">
+                  <label for="nombre" class="form-label-personalizado">👤 Nombre completo <span style="color:var(--color-acento)">*</span></label>
+                  <input
+                    type="text"
+                    id="nombre"
+                    class="form-control-personalizado"
+                    placeholder="Ej: María García"
+                    autocomplete="name"
+                    aria-required="true"
+                    aria-describedby="errorNombre"
+                  />
+                  <span class="mensaje-error" id="errorNombre" role="alert">El nombre debe tener al menos 3 caracteres.</span>
+                </div>
+
+                <!-- Campo Email -->
+                <div class="mb-4">
+                  <label for="email" class="form-label-personalizado">✉ Correo electrónico <span style="color:var(--color-acento)">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-control-personalizado"
+                    placeholder="Ej: maria@correo.com"
+                    autocomplete="email"
+                    aria-required="true"
+                    aria-describedby="errorEmail"
+                  />
+                  <span class="mensaje-error" id="errorEmail" role="alert">Ingresa un correo electrónico válido.</span>
+                </div>
+
+                <!-- Campo Select (Destino) -->
+                <div class="mb-4">
+                  <label for="destino" class="form-label-personalizado">📍 Destino de interés <span style="color:var(--color-acento)">*</span></label>
+                  <select
+                    id="destino"
+                    class="form-control-personalizado"
+                    aria-required="true"
+                    aria-describedby="errorDestino"
+                  >
+                    <option value="">— Selecciona un destino —</option>
+                    <option value="cartagena">Cartagena de Indias</option>
+                    <option value="medellin">Medellín</option>
+                    <option value="amazonas">Amazonas (Leticia)</option>
+                    <option value="cafetero">Eje Cafetero</option>
+                    <option value="tayrona">Parque Tayrona</option>
+                    <option value="tatacoa">Desierto de la Tatacoa</option>
+                    <option value="sanandres">San Andrés Isla</option>
+                    <option value="pacifico">Bahía Solano / Pacífico</option>
+                    <option value="otro">Otro destino</option>
+                  </select>
+                  <span class="mensaje-error" id="errorDestino" role="alert">Por favor selecciona un destino de interés.</span>
+                </div>
+
+                <!-- Campo Mensaje -->
+                <div class="mb-4">
+                  <label for="mensaje" class="form-label-personalizado">💬 Mensaje <span style="color:var(--color-acento)">*</span></label>
+                  <textarea
+                    id="mensaje"
+                    class="form-control-personalizado"
+                    rows="5"
+                    placeholder="Cuéntanos sobre tu viaje ideal: fechas, número de viajeros, actividades de interés..."
+                    aria-required="true"
+                    aria-describedby="errorMensaje"
+                    style="resize:vertical"
+                  ></textarea>
+                  <span class="mensaje-error" id="errorMensaje" role="alert">El mensaje debe tener al menos 20 caracteres.</span>
+                </div>
+
+                <!-- Checkbox de términos -->
+                <div class="mb-4">
+                  <div class="d-flex align-items-start gap-2">
+                    <input
+                      type="checkbox"
+                      id="terminos"
+                      style="margin-top:4px;width:18px;height:18px;accent-color:var(--color-primario);flex-shrink:0;cursor:pointer"
+                      aria-required="true"
+                      aria-describedby="errorTerminos"
+                    />
+                    <label for="terminos" style="cursor:pointer;font-size:0.9rem;color:var(--color-texto-suave)">
+                      He leído y acepto la <a href="#" style="color:var(--color-primario);font-weight:600">Política de Privacidad</a> y los <a href="#" style="color:var(--color-primario);font-weight:600">Términos y Condiciones</a> de Colombia Mágica. <span style="color:var(--color-acento)">*</span>
+                    </label>
+                  </div>
+                  <span class="mensaje-error" id="errorTerminos" role="alert">Debes aceptar los términos y condiciones.</span>
+                </div>
+
+                <!-- Botón de envío -->
+                <button type="button" id="btnEnviar" onclick="enviarFormulario()" class="btn-primario w-100" style="font-size:1rem;padding:1rem">
+                  ✉ Enviar mensaje
+                </button>
+
+                <!-- Alerta de éxito -->
+                <div class="alerta-exito" id="alertaExito" role="alert">
+                  <div style="font-size:2.5rem;margin-bottom:0.75rem">🎉</div>
+                  <h3 style="font-family:var(--fuente-titulo);margin-bottom:0.5rem">¡Mensaje enviado con éxito!</h3>
+                  <p style="opacity:0.9;margin:0">Gracias por contactarnos. Un asesor de viajes te responderá en menos de 24 horas en el correo indicado.</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- INFORMACIÓN DE CONTACTO -->
+          <aside class="col-lg-5">
+            <h2 class="seccion-titulo">Información de contacto</h2>
+            <div class="linea-decorativa"></div>
+
+            <div class="aside-card">
+              <h4>📍 Oficina Principal</h4>
+              <ul>
+                <li>Carrera 7 # 32-16, Bogotá</li>
+                <li>Colombia, Sudamérica</li>
+                <li>CP: 110311</li>
+              </ul>
+            </div>
+
+            <div class="aside-card">
+              <h4>📞 Teléfonos</h4>
+              <ul>
+                <li>+57 (1) 234-5678 — Bogotá</li>
+                <li>+57 300 123 4567 — WhatsApp</li>
+                <li>01 8000 510 000 — Línea gratuita</li>
+              </ul>
+            </div>
+
+            <div class="aside-card">
+              <h4>⏰ Horarios de atención</h4>
+              <ul>
+                <li>Lunes a Viernes: 8:00 AM – 6:00 PM</li>
+                <li>Sábados: 9:00 AM – 2:00 PM</li>
+                <li>Domingos: Cerrado</li>
+              </ul>
+            </div>
+
+            <div class="aside-card">
+              <h4>📧 Correos electrónicos</h4>
+              <ul>
+                <li>info@colombiamagica.co</li>
+                <li>reservas@colombiamagica.co</li>
+                <li>soporte@colombiamagica.co</li>
+              </ul>
+            </div>
+
+            <div class="aside-card">
+              <h4>🌐 Síguenos en redes</h4>
+              <ul>
+                <li>📘 /ColombiamagicaOficial</li>
+                <li>📸 @colombia_magica</li>
+                <li>🐦 @ColMagicaTour</li>
+                <li>▶ ColombiamagicaTV</li>
+              </ul>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-marca">🌿 Colombia<span>Mágica</span></div>
+          <p>El portal turístico más completo para descubrir los tesoros de Colombia.</p>
+        </div>
+        <div class="col-6 col-lg-2 footer-links">
+          <h5>Páginas</h5>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="informacion.html">Destinos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="tabla.html">Itinerarios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3 footer-links">
+          <h5>Destinos</h5>
+          <ul>
+            <li><a href="informacion.html">Cartagena</a></li>
+            <li><a href="informacion.html">Medellín</a></li>
+            <li><a href="informacion.html">Amazonas</a></li>
+            <li><a href="informacion.html">Eje Cafetero</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 footer-links">
+          <h5>Contacto</h5>
+          <ul>
+            <li><a href="contacto.html">✉ info@colombiamagica.co</a></li>
+            <li><a href="#">📘 Facebook</a></li>
+            <li><a href="#">📸 Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="footer-bottom text-center">
+        <p>&copy; 2024 Colombia Mágica — Portal Turístico. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    // Función global para el botón de envío (llama la lógica del script.js)
+    function enviarFormulario() {
+      // Disparar validación simulando el evento submit del contenedor
+      const campoNombre  = document.getElementById('nombre');
+      const campoEmail   = document.getElementById('email');
+      const campoDestino = document.getElementById('destino');
+      const campoMensaje = document.getElementById('mensaje');
+      const campoTerms   = document.getElementById('terminos');
+      const alertaExito  = document.getElementById('alertaExito');
+
+      function mostrarError(campo, mensajeEl, texto) {
+        campo.classList.add('error'); campo.classList.remove('exito');
+        mensajeEl.textContent = texto; mensajeEl.classList.add('visible');
+      }
+      function marcarExito(campo, mensajeEl) {
+        campo.classList.remove('error'); campo.classList.add('exito');
+        mensajeEl.classList.remove('visible');
+      }
+
+      let valido = true;
+
+      const errNombre = document.getElementById('errorNombre');
+      if (campoNombre.value.trim().length < 3) { mostrarError(campoNombre, errNombre, 'El nombre debe tener al menos 3 caracteres.'); valido = false; }
+      else { marcarExito(campoNombre, errNombre); }
+
+      const errEmail = document.getElementById('errorEmail');
+      const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!regexEmail.test(campoEmail.value.trim())) { mostrarError(campoEmail, errEmail, 'Ingresa un correo electrónico válido.'); valido = false; }
+      else { marcarExito(campoEmail, errEmail); }
+
+      const errDestino = document.getElementById('errorDestino');
+      if (campoDestino.value === '') { mostrarError(campoDestino, errDestino, 'Por favor selecciona un destino de interés.'); valido = false; }
+      else { marcarExito(campoDestino, errDestino); }
+
+      const errMensaje = document.getElementById('errorMensaje');
+      if (campoMensaje.value.trim().length < 20) { mostrarError(campoMensaje, errMensaje, 'El mensaje debe tener al menos 20 caracteres.'); valido = false; }
+      else { marcarExito(campoMensaje, errMensaje); }
+
+      const errTerms = document.getElementById('errorTerminos');
+      if (!campoTerms.checked) { errTerms.textContent = 'Debes aceptar los términos y condiciones.'; errTerms.classList.add('visible'); valido = false; }
+      else { errTerms.classList.remove('visible'); }
+
+      if (valido) {
+        alertaExito.classList.add('visible');
+        campoNombre.value = ''; campoEmail.value = ''; campoDestino.value = ''; campoMensaje.value = ''; campoTerms.checked = false;
+        [campoNombre, campoEmail, campoDestino, campoMensaje].forEach(c => c.classList.remove('exito', 'error'));
+        alertaExito.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(() => alertaExito.classList.remove('visible'), 6000);
+      }
+    }
+
+    // Feedback en tiempo real
+    document.getElementById('nombre').addEventListener('input', function() {
+      const err = document.getElementById('errorNombre');
+      if (this.value.trim().length < 3) { this.classList.add('error'); this.classList.remove('exito'); err.classList.add('visible'); }
+      else { this.classList.remove('error'); this.classList.add('exito'); err.classList.remove('visible'); }
+    });
+    document.getElementById('email').addEventListener('input', function() {
+      const err = document.getElementById('errorEmail');
+      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!re.test(this.value.trim())) { this.classList.add('error'); this.classList.remove('exito'); err.classList.add('visible'); }
+      else { this.classList.remove('error'); this.classList.add('exito'); err.classList.remove('visible'); }
+    });
+    document.getElementById('mensaje').addEventListener('input', function() {
+      const err = document.getElementById('errorMensaje');
+      if (this.value.trim().length < 20) { this.classList.add('error'); this.classList.remove('exito'); err.classList.add('visible'); }
+      else { this.classList.remove('error'); this.classList.add('exito'); err.classList.remove('visible'); }
+    });
+  </script>
+</body>
+</html>
